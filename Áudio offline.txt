@@ -1,0 +1,11 @@
+﻿English in Action • Áudio offline
+
+Extraia a pasta e abra index.html em um navegador atualizado.
+
+Para praticar, pressione U ou use Apoio > Ouvir e repetir. Na versão de 13 etapas, encontre o botão na etapa 7. A faixa começa ao abrir o treino. Ouça, espere a indicação Repita e diga a expressão em voz alta.
+
+Escolha um trecho na lista, ajuste a velocidade ou use Repetir. Salvar WAV guarda uma cópia da faixa com as pausas. Fechar e Esc interrompem a reprodução.
+
+Nos slides, clique nas palavras sublinhadas do glossário e das associações para ouvir cada item. Os controles de escuta, diálogo e leitura permanecem disponíveis nas respectivas aulas.
+
+As gravações estão dentro dos arquivos HTML. Os treinos usam as vozes originais da coleção, editadas com ajuste de volume e pausas, sem síntese de fala do dispositivo.

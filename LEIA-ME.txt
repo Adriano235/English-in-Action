@@ -1,0 +1,33 @@
+﻿ENGLISH IN ACTION
+V8.0 • Material Expressive Edition
+
+Para abrir a coleção
+Extraia o ZIP inteiro. Abra index.html no navegador e escolha a série e a unidade. Mantenha as subpastas juntas para acessar o índice e as unidades.
+
+Os áudios estão dentro dos HTML. A pasta capas contém as miniaturas e as pranchas de imagens das leituras e atividades. Para levar o material para outro computador, copie a pasta completa.
+
+Durante a aula
+• Use as setas para mudar de slide e I para abrir o índice da unidade.
+• Pressione F para alternar a tela cheia. Em navegadores que limitam esse comando, use F11.
+• Pressione M para ocultar as barras. Aproxime o ponteiro das bordas superior e inferior para consultar os controles. Pressione M novamente para restaurar a vista normal.
+• Mostrar atividades abre as questões ao lado do material. Ocultar atividades devolve o espaço ao texto ou ao quadro.
+• Conferir controla uma resposta. A tecla R alterna as respostas da atividade nas telas que permitem correção.
+• Use as setas internas das páginas de leitura e das atividades mais longas para acessar as partes seguintes.
+• Em cartões de vocabulário, toque na expressão para ouvir e em Ver tradução para conferir o significado.
+• Nos quadros com Passo a passo, avance pelos exemplos. Ver tudo restaura o quadro completo.
+• O botão Jogos reúne os desafios interativos da aula.
+
+Escuta offline
+Use Ouvir para a gravação do slide. A barra permite pausar, continuar, repetir o trecho e mudar a velocidade. A marcação de frases é aproximada. Pressione U para abrir Ouvir e repetir. A voz e as pausas já estão gravadas. O player não usa a síntese de voz do sistema. O primeiro clique permite ao navegador iniciar o áudio.
+
+Organização visual
+A cor e o nome da etapa identificam o tipo de trabalho. A linha abaixo do contador mostra o avanço na apresentação. Os controles dão suporte ao teclado e às preferências de movimento reduzido do navegador.
+
+Recursos
+O sistema de design está em estilos/sistema.css. Os componentes da aula e do índice estão em estilos/aula.css e estilos/indice.css. As fontes incorporadas usam a licença incluída em estilos/OFL.txt. A pasta capas guarda as miniaturas usadas pelo índice.
+
+Para projetar
+Ajuste o navegador a 100% e use tela cheia. O conteúdo se adapta aos formatos 16:9 e 4:3. A opção de ampliar texto pode redistribuir a leitura por mais páginas.
+
+Versões de abertura do 9º ano
+Os arquivos extras na raiz são duas apresentações da abertura do 9º ano. Unidade_01.html mantém o roteiro regular e Unidade_01_13_etapas.html agrupa o mesmo tema em 13 etapas. Nesta última, use as setas internas para percorrer as partes e o botão Ouvir e repetir na etapa 7 para praticar.

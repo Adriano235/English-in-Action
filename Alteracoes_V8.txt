@@ -1,0 +1,12 @@
+﻿ENGLISH IN ACTION
+V8.0 • Material Expressive Edition
+Resumo das alterações
+
+• O índice reúne busca, seleção por série, fotos das unidades e acesso aos conteúdos. Cada edição parcial mostra apenas as dez unidades da série correspondente.
+• As capas combinam o tema da unidade, uma imagem em destaque, o número em uma forma orgânica e acessos às aulas. A linguagem gráfica varia entre o Ensino Fundamental e o Ensino Médio.
+• A leitura usa uma superfície contínua. Cartões ilustrados, bancos de palavras e associações distinguem termo, imagem e tradução.
+• A gramática ganhou comparações com divisões leves. A prática usa numeração em destaque, alternativas arredondadas, correção progressiva e identificação por cor e texto.
+• As falas têm posições e marcas de interlocutor próprias. Modelos de escrita, revisão e respostas usam superfícies de apoio com contraste reforçado.
+• A navegação reúne botões de ação, realce de foco, ícones vetoriais locais e indicação de progresso. As transições respeitam a opção de movimento reduzido.
+• A apresentação usa variáveis CSS de cores, tipografia, espaços, cantos e movimento. Os arquivos de estilo compartilhados acompanham uma cópia interna para abrir cada unidade isoladamente.
+• A sequência didática, as imagens, as gravações, os exemplos, os comandos, os jogos e as chaves de correção foram mantidos. As gravações permanecem incorporadas, sem depender de uma voz do sistema.
